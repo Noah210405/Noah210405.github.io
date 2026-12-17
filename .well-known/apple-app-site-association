@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A49LL7NB32.de.itsdone.app"],
+        "components": [
+          { "/": "/wearables", "comment": "Rücksprung der Meta AI App" },
+          { "/": "/wearables/*", "comment": "Rücksprung der Meta AI App" }
+        ]
+      }
+    ]
+  }
+}
